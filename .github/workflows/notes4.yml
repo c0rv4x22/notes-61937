@@ -1,0 +1,7 @@
+name: Notes
+on: workflow_dispatch
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: notes-org-41562/notes-23581@main
