@@ -4,4 +4,4 @@ jobs:
   run:
     runs-on: ubuntu-latest
     steps:
-      - uses: notes-org-36814/notes-58213@main
+      - uses: notes-org-93046/notes-58213@main
